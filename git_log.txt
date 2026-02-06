@@ -1,0 +1,42 @@
+commit b747db8beebe0446e62122d83aad05ed3fc09816
+Merge: 161add5 f5c3462
+Author: Alejandro Lopez <alexghyet@gmail.com>
+Date:   Thu Feb 5 23:46:57 2026 -0800
+
+    Resolved Merge Conflict
+
+commit f5c3462131dc301eeac9c78ae8905a251d8f2e72
+Author: Alejandro Lopez <alexghyet@gmail.com>
+Date:   Thu Feb 5 23:45:44 2026 -0800
+
+    Added favorite game
+
+commit 161add503e0b24a42768229cceaf4a29162b8414
+Author: Alejandro Lopez <alexghyet@gmail.com>
+Date:   Thu Feb 5 23:44:32 2026 -0800
+
+    added favorite pokemon
+
+commit 064d38ab4374ef1870958daf3d172cdf57cb5891
+Author: Alejandro Lopez <alexghyet@gmail.com>
+Date:   Thu Feb 5 23:42:17 2026 -0800
+
+    Added README
+
+commit 55e3760f64dbb7390b9b86ac567da8de6701d3a6
+Author: Alejandro Lopez <alexghyet@gmail.com>
+Date:   Thu Feb 5 23:35:14 2026 -0800
+
+    filled info
+
+commit c3b03c1a97feecfac2fff53a73b3c9c342b60683
+Author: Alejandro Lopez <alexghyet@gmail.com>
+Date:   Thu Feb 5 23:28:11 2026 -0800
+
+    Filled in index.html info
+
+commit 1d2bfc0c7ca5c63bb12bd6add9fed720c852ae70
+Author: JValenzuela1 <74166160+JValenzuela1@users.noreply.github.com>
+Date:   Wed Aug 28 01:13:39 2024 -0700
+
+    Added index.html
